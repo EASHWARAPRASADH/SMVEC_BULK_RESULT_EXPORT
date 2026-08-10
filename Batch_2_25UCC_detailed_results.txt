@@ -1,0 +1,1041 @@
+==========================================================================================
+                              BATCH 2 (25UCC SERIES) RESULTS                              
+==========================================================================================
+
+
+==========================================================================================
+Register Number: 24UCC003 | Name: AMUTHAVEL A | DOB: 19/07/2006 | SGPA: 4.7 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	0	F	FAIL
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	7	C	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	5	E	PASS
+2	U23ENBC02	Communicative English - II	7	C	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	8	B	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC001 | Name: AMURDHAVALLI S | DOB: 18/04/2008 | SGPA: 8.26 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC002 | Name: ANANDHIYA A | DOB: 02/07/2008 | SGPA: 8.3 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC003 | Name: ANISHA R | DOB: 22/12/2007 | SGPA: 6.48 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	6	D	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	5	E	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC004 | Name: ARIVAN I | DOB: 08/05/2008 | SGPA: 6.09 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	6	D	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC005 | Name: ARUNESHWAR V | DOB: 19/03/2008 | SGPA: 4.87 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	0	F	FAIL
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	7	C	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	7	C	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC006 | Name: ASWIN | DOB: 27/10/2007 | SGPA: 4.3 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	0	F	FAIL
+2	U23BSTC01	Physical Science for Engineers	5	E	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	7	C	PASS
+2	U23CCT201	Digital Electronics	6	D	PASS
+2	U23CSPC02	Data Structures Laboratory	7	C	PASS
+2	U23CSTC03	Data Structures	5	E	PASS
+2	U23ENBC02	Communicative English - II	7	C	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC007 | Name: ATHITHYA V | DOB: 10/01/2008 | SGPA: 7.52 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC008 | Name: BASSA SRIKAR SAI CHARAN | DOB: 22/01/2008 | SGPA: 7.61 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC009 | Name: BODDU SANTHOSH | DOB: 29/02/2008 | SGPA: 8.04 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC010 | Name: DEEPA SRI T | DOB: 19/05/2008 | SGPA: 9.09 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	10	S	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	8	B	PASS
+
+
+==========================================================================================
+Register Number: 25UCC011 | Name: DHAKSHANAMOORTHI B | DOB: 24/07/2008 | SGPA: 6.61 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	7	C	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC012 | Name: DHASHVANTH B | DOB: 08/01/2008 | SGPA: 7.22 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC013 | Name: DINEASH S | DOB: 22/04/2008 | SGPA: 8.22 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC014 | Name: GURUBHARATHI E | DOB: 24/12/2007 | SGPA: 5.91 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	5	E	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC015 | Name: HARITHA R | DOB: 22/01/2008 | SGPA: 8.39 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC016 | Name: JASEEMA YASMIN A | DOB: 20/04/2008 | SGPA: 7.22 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	5	E	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC017 | Name: JAYASURIYA S | DOB: 13/12/2007 | SGPA: 7.61 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC018 | Name: JEEVALAKSHMI V | DOB: 18/07/2008 | SGPA: 7.87 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC019 | Name: JERRY R | DOB: 02/12/2007 | SGPA: 6.22 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC020 | Name: KARTHIKA K | DOB: 26/11/2007 | SGPA: 7.96 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC021 | Name: KAVYAA | DOB: 15/12/2007 | SGPA: 8.57 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC022 | Name: LITHEESH S | DOB: 06/08/2007 | SGPA: 5.13 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	0	F	FAIL
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC023 | Name: MITHRA A | DOB: 02/12/2007 | SGPA: 8.43 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC024 | Name: MOHAMED RIYAZ A | DOB: 19/08/2008 | SGPA: 6.13 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	0	F	FAIL
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	7	C	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC025 | Name: MOHAN SREE R | DOB: 30/12/2007 | SGPA: 7.13 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	6	D	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC026 | Name: MOHANALAKSHMI A | DOB: 05/11/2007 | SGPA: 7.04 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC027 | Name: MONICKA S | DOB: 26/01/2008 | SGPA: 9.17 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	9	A	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	9	A	PASS
+
+
+==========================================================================================
+Register Number: 25UCC028 | Name: NARENKUMAR S | DOB: 21/08/2007 | SGPA: 7.61 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC029 | Name: NETHRAA S | DOB: 23/04/2008 | SGPA: 7.74 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC030 | Name: NISHANTHINI S | DOB: 20/05/2008 | SGPA: 8.04 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC031 | Name: NITHYASHRI S | DOB: 16/10/2007 | SGPA: 7.26 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC032 | Name: PRADAP B | DOB: 30/06/2007 | SGPA: 7.52 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	7	C	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC033 | Name: PRAVIN KUMAR S | DOB: 01/01/2008 | SGPA: 5.87 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	6	D	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC034 | Name: PRIYA M | DOB: 29/03/2008 | SGPA: 8.09 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC035 | Name: RAKSHANA DEVI R | DOB: 18/08/2007 | SGPA: 7.87 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC036 | Name: REISHI KOTHANDARAMAN M | DOB: 20/08/2007 | SGPA: 7.78 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC037 | Name: RIYASHREE N | DOB: 12/10/2007 | SGPA: 8.65 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	9	A	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC038 | Name: M R SACHIN ALEXENDER | DOB: 03/04/2007 | SGPA: 7.87 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC039 | Name: M S SANCHANA | DOB: 20/01/2008 | SGPA: 8.13 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC040 | Name: SANJAI S | DOB: 10/08/2007 | SGPA: 8.22 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC041 | Name: SANJAY | DOB: 06/09/2007 | SGPA: 7.91 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC042 | Name: R SARAVANAN | DOB: 24/06/2008 | SGPA: 8.48 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC043 | Name: SERAPHIN FEBIOLA F | DOB: 15/04/2008 | SGPA: 8.65 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC044 | Name: A SHAILENDHIRAH | DOB: 17/08/2007 | SGPA: 8.3 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	8	B	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC045 | Name: SHAJAN H | DOB: 01/01/2008 | SGPA: 1.96 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	0	F	FAIL
+2	U23BSTC01	Physical Science for Engineers	0	FA	FAIL
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	7	C	PASS
+2	U23CCT201	Digital Electronics	5	E	PASS
+2	U23CSPC02	Data Structures Laboratory	7	C	PASS
+2	U23CSTC03	Data Structures	0	F	FAIL
+2	U23ENBC02	Communicative English - II	0	FA	FAIL
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC046 | Name: SHUBATHRA S | DOB: 26/10/2007 | SGPA: 9.22 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	10	S	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	9	A	PASS
+2	U23ENBC02	Communicative English - II	10	S	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	8	B	PASS
+
+
+==========================================================================================
+Register Number: 25UCC047 | Name: SITHANANTHAN S | DOB: 24/09/2007 | SGPA: 8.7 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	8	B	PASS
+
+
+==========================================================================================
+Register Number: 25UCC048 | Name: SIVA HARISH V | DOB: 21/08/2007 | SGPA: 7.78 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC049 | Name: SONAA SRI R | DOB: 02/05/2008 | SGPA: 7.83 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC050 | Name: R SRIHARAN | DOB: 24/09/2007 | SGPA: 9.13 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	10	S	PASS
+
+
+==========================================================================================
+Register Number: 25UCC051 | Name: SUBIKSHA G | DOB: 28/06/2008 | SGPA: 8.35 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC052 | Name: SUJITHRA R | DOB: 04/07/2008 | SGPA: 7.35 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	7	C	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC053 | Name: SUMITHRA B | DOB: 11/03/2008 | SGPA: 8.83 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	9	A	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	9	A	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC054 | Name: SURIYA | DOB: 07/06/2007 | SGPA: 2.96 | Status: FAIL
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	0	F	FAIL
+2	U23BSTC01	Physical Science for Engineers	5	E	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	7	C	PASS
+2	U23CCT201	Digital Electronics	0	F	FAIL
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	0	F	FAIL
+2	U23ENBC02	Communicative English - II	7	C	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	0	F	FAIL
+
+
+==========================================================================================
+Register Number: 25UCC055 | Name: SWEDHASRI S | DOB: 21/07/2008 | SGPA: 8.17 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	10	S	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	10	S	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	10	S	PASS
+2	U23CSTC03	Data Structures	8	B	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	7	C	PASS
+
+
+==========================================================================================
+Register Number: 25UCC056 | Name: VARSHNI E | DOB: 14/03/2008 | SGPA: 8.04 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	8	B	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	10	S	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	6	D	PASS
+
+
+==========================================================================================
+Register Number: 25UCC057 | Name: S VISHVESHVAR | DOB: 15/05/2007 | SGPA: 7.13 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	7	C	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	9	A	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC058 | Name: VYSAKHI SREEKANDH | DOB: 03/01/2008 | SGPA: 6.87 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	9	A	PASS
+2	U23CCP201	Digital Electronics Laboratory	8	B	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	7	C	PASS
+2	U23CSTC03	Data Structures	6	D	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	8	B	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC059 | Name: YOGESH SELVA C | DOB: 10/12/2007 | SGPA: 6.61 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	7	C	PASS
+2	U23ADTC01	Programming in Python	6	D	PASS
+2	U23BSTC01	Physical Science for Engineers	7	C	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	7	C	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	8	B	PASS
+2	U23CSTC03	Data Structures	5	E	PASS
+2	U23ENBC02	Communicative English - II	8	B	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	8	B	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
+
+==========================================================================================
+Register Number: 25UCC060 | Name: YOGITHA K | DOB: 07/01/2008 | SGPA: 7.83 | Status: PASS
+==========================================================================================
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+2	U23ADPC01	Programming in Python Laboratory	9	A	PASS
+2	U23ADTC01	Programming in Python	8	B	PASS
+2	U23BSTC01	Physical Science for Engineers	9	A	PASS
+2	U23CCM202	Sports Yoga and NSS	10	S	PASS
+2	U23CCP201	Digital Electronics Laboratory	9	A	PASS
+2	U23CCT201	Digital Electronics	8	B	PASS
+2	U23CSPC02	Data Structures Laboratory	9	A	PASS
+2	U23CSTC03	Data Structures	7	C	PASS
+2	U23ENBC02	Communicative English - II	9	A	PASS
+2	U23ESPC02	Design Thinking and IDEA Lab	10	S	PASS
+2	U23MATC02	Engineering Mathematics II	5	E	PASS
+
