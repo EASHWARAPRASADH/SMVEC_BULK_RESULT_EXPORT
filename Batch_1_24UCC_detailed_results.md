@@ -169,17 +169,46 @@
 
 ---
 
-### 24UCC010 - N/A
-**Date of Birth:** `11/04/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC010 - DHANU SRI M
+**Date of Birth:** `04/11/2006` | **SGPA:** `9` | **Status:** `PASS`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 9 | A | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 9 | A | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 9 | A | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 10 | S | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 9 | A | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 10 | S | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 8 | B | PASS |
+| 4 | U23KHB401 | Cryptography and Cyber Security | 9 | A | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 9 | A | PASS |
 
 ---
 
-### 24UCC011 - N/A
-**Date of Birth:** `06/09/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC011 - DINESH E
+**Date of Birth:** `09/06/2006` | **SGPA:** `8.13` | **Status:** `PASS`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 8 | B | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 9 | A | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 8 | B | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 10 | S | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 7 | C | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 7 | C | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 8 | B | PASS |
 
 ---
 
@@ -247,10 +276,24 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC016 - N/A
-**Date of Birth:** `08/01/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC016 - GOKULNATH S
+**Date of Birth:** `01/08/2007` | **SGPA:** `4.35` | **Status:** `FAIL`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 10 | S | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 0 | F | FAIL |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 8 | B | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 0 | F | FAIL |
+| 4 | U23ENPC02 | General Proficiency - II | 8 | B | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 9 | A | PASS |
+| 4 | U23ITTC02 | Programming in Java | 0 | F | FAIL |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 5 | E | PASS |
 
 ---
 
@@ -318,38 +361,108 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC020 - N/A
-**Date of Birth:** `03/01/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC020 - HITESHREE M
+**Date of Birth:** `01/03/2007` | **SGPA:** `9.43` | **Status:** `PASS`
 
-_No Result Found on Portal_
-
----
-
-### 24UCC021 - N/A
-**Date of Birth:** `02/07/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
-
-_No Result Found on Portal_
-
----
-
-### 24UCC022 - N/A
-**Date of Birth:** `05/08/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
-
-_No Result Found on Portal_
-
----
-
-### 24UCC023 - N/A
-**Date of Birth:** `11/08/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
-
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 9 | A | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 10 | S | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 10 | S | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 10 | S | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 10 | S | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 10 | S | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 9 | A | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 10 | S | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 9 | A | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 9 | A | PASS |
 
 ---
 
-### 24UCC024 - N/A
-**Date of Birth:** `05/10/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC021 - IESWARYA E
+**Date of Birth:** `07/02/2007` | **SGPA:** `4.74` | **Status:** `FAIL`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 6 | D | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 8 | B | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 7 | C | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 5 | E | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 8 | B | PASS |
+| 4 | U23ITTC02 | Programming in Java | 0 | F | FAIL |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 0 | F | FAIL |
+
+---
+
+### 24UCC022 - JEEVAN S
+**Date of Birth:** `08/05/2007` | **SGPA:** `7.91` | **Status:** `PASS`
+
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 8 | B | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 8 | B | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 8 | B | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 8 | B | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 9 | A | PASS |
+| 4 | U23ITTC02 | Programming in Java | 6 | D | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 8 | B | PASS |
+
+---
+
+### 24UCC023 - KARTHIKEYAN T
+**Date of Birth:** `08/11/2006` | **SGPA:** `7.52` | **Status:** `PASS`
+
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 8 | B | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 10 | S | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 7 | C | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 8 | B | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 7 | C | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 9 | A | PASS |
+| 4 | U23ITTC02 | Programming in Java | 5 | E | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 8 | B | PASS |
+
+---
+
+### 24UCC024 - KEERTHIPRIYA S
+**Date of Birth:** `10/05/2007` | **SGPA:** `8.04` | **Status:** `PASS`
+
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 8 | B | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 10 | S | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 8 | B | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 10 | S | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 8 | B | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 8 | B | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 10 | S | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 6 | D | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 8 | B | PASS |
 
 ---
 
@@ -437,10 +550,24 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC029 - N/A
-**Date of Birth:** `02/03/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC029 - MITHULA T
+**Date of Birth:** `03/02/2007` | **SGPA:** `7.35` | **Status:** `PASS`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 8 | B | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 7 | C | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 7 | C | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 8 | B | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 10 | S | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 9 | A | PASS |
+| 4 | U23ITTC02 | Programming in Java | 6 | D | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 6 | D | PASS |
 
 ---
 
@@ -530,10 +657,24 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC034 - N/A
-**Date of Birth:** `05/11/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC034 - NITESHWAR P
+**Date of Birth:** `11/05/2007` | **SGPA:** `6.78` | **Status:** `PASS`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 6 | D | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 6 | D | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 5 | E | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 5 | E | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 8 | B | PASS |
 
 ---
 
@@ -579,38 +720,109 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC037 - N/A
-**Date of Birth:** `05/07/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC037 - PAVAN M
+**Date of Birth:** `07/05/2007` | **SGPA:** `8.61` | **Status:** `PASS`
 
-_No Result Found on Portal_
-
----
-
-### 24UCC038 - N/A
-**Date of Birth:** `06/05/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
-
-_No Result Found on Portal_
-
----
-
-### 24UCC039 - N/A
-**Date of Birth:** `06/05/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
-
-_No Result Found on Portal_
-
----
-
-### 24UCC040 - N/A
-**Date of Birth:** `06/12/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
-
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 9 | A | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 9 | A | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 9 | A | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 8 | B | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 9 | A | PASS |
+| 4 | U23ITTC02 | Programming in Java | 7 | C | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 9 | A | PASS |
 
 ---
 
-### 24UCC041 - N/A
-**Date of Birth:** `04/01/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC038 - POOJA S
+**Date of Birth:** `05/06/2006` | **SGPA:** `6.22` | **Status:** `FAIL`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 8 | B | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 8 | B | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 0 | F | FAIL |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 8 | B | PASS |
+| 4 | U23ITTC02 | Programming in Java | 5 | E | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 6 | D | PASS |
+
+---
+
+### 24UCC039 - POOMIJA S
+**Date of Birth:** `05/06/2006` | **SGPA:** `4` | **Status:** `FAIL`
+
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 5 | E | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 7 | C | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 0 | F | FAIL |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 8 | B | PASS |
+| 4 | U23ITTC02 | Programming in Java | 0 | F | FAIL |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 0 | F | FAIL |
+
+---
+
+### 24UCC040 - PRASANA VENGATES M
+**Date of Birth:** `12/06/2006` | **SGPA:** `8.09` | **Status:** `PASS`
+
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 8 | B | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 8 | B | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 9 | A | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 8 | B | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 6 | D | PASS |
+| 4 | U23KHB401 | Cryptography and Cyber Security | 9 | A | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 8 | B | PASS |
+
+---
+
+### 24UCC041 - PRETTHY S
+**Date of Birth:** `01/04/2007` | **SGPA:** `8.43` | **Status:** `PASS`
+
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 8 | B | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 10 | S | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 8 | B | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 10 | S | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 9 | A | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 10 | S | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 9 | A | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 7 | C | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 8 | B | PASS |
 
 ---
 
@@ -677,10 +889,24 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC045 - N/A
-**Date of Birth:** `03/09/2007` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC045 - REEGAN C
+**Date of Birth:** `09/03/2007` | **SGPA:** `7.09` | **Status:** `PASS`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 5 | E | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 7 | C | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 10 | S | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 8 | B | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 10 | S | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 5 | E | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 7 | C | PASS |
 
 ---
 
@@ -747,10 +973,24 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC049 - N/A
-**Date of Birth:** `12/05/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC049 - SAKTHIVEL N
+**Date of Birth:** `05/12/2006` | **SGPA:** `6.3` | **Status:** `FAIL`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 9 | A | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 8 | B | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 10 | S | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 9 | A | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 10 | S | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 7 | C | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 9 | A | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 7 | C | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 10 | S | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 10 | S | PASS |
+| 4 | U23ITTC02 | Programming in Java | 0 | F | FAIL |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 5 | E | PASS |
 
 ---
 
@@ -797,10 +1037,24 @@ _No Result Found on Portal_
 
 ---
 
-### 24UCC052 - N/A
-**Date of Birth:** `10/08/2006` | **SGPA:** `N/A` | **Status:** `NO_DATA`
+### 24UCC052 - SUJIT K
+**Date of Birth:** `08/10/2006` | **SGPA:** `7.09` | **Status:** `PASS`
 
-_No Result Found on Portal_
+| Sem | Subject Code | Subject Name | Point | Grade Point | Result |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 4 | U23CCB401 | Operating Systems Principles and Practices | 7 | C | PASS |
+| 4 | U23CCC492 | Certification course-IV : Cyber Security | 10 | S | PASS |
+| 4 | U23CCE401 | Professional Elective - I : Mobile Communication and Networks | 7 | C | PASS |
+| 4 | U23CCM404 | Right to Information and Good Governance | 9 | A | PASS |
+| 4 | U23CCP403 | Computer and Communication Networks Laboratory | 10 | S | PASS |
+| 4 | U23CCS402 | Skill Enhancement Course II : Computer Hardware and Troubleshooting | 9 | A | PASS |
+| 4 | U23CCT406 | Computer and Communication Networks | 9 | A | PASS |
+| 4 | U23CSPC03 | Database Management Systems Laboratory | 8 | B | PASS |
+| 4 | U23CSTC04 | Database Management Systems | 5 | E | PASS |
+| 4 | U23ENPC02 | General Proficiency - II | 9 | A | PASS |
+| 4 | U23ITPC02 | Programming in Java Laboratory | 9 | A | PASS |
+| 4 | U23ITTC02 | Programming in Java | 5 | E | PASS |
+| 4 | U23MATC05 | Discrete Mathematics and Graph Theory | 7 | C | PASS |
 
 ---
 

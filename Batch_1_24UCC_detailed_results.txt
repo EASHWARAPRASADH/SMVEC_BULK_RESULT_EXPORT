@@ -157,15 +157,42 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC010 | Name: N/A | DOB: 11/04/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC010 | Name: DHANU SRI M | DOB: 04/11/2006 | SGPA: 9 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	9	A	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	9	A	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	9	A	PASS
+4	U23CSPC03	Database Management Systems Laboratory	10	S	PASS
+4	U23CSTC04	Database Management Systems	9	A	PASS
+4	U23ENPC02	General Proficiency - II	10	S	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	8	B	PASS
+4	U23KHB401	Cryptography and Cyber Security	9	A	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	9	A	PASS
 
 
 ==========================================================================================
-Register Number: 24UCC011 | Name: N/A | DOB: 06/09/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC011 | Name: DINESH E | DOB: 09/06/2006 | SGPA: 8.13 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	8	B	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	9	A	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	8	B	PASS
+4	U23CSPC03	Database Management Systems Laboratory	10	S	PASS
+4	U23CSTC04	Database Management Systems	7	C	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	7	C	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	8	B	PASS
 
 
 ==========================================================================================
@@ -227,9 +254,22 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC016 | Name: N/A | DOB: 08/01/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC016 | Name: GOKULNATH S | DOB: 01/08/2007 | SGPA: 4.35 | Status: FAIL
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	10	S	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	0	F	FAIL
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	8	B	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	0	F	FAIL
+4	U23ENPC02	General Proficiency - II	8	B	PASS
+4	U23ITPC02	Programming in Java Laboratory	9	A	PASS
+4	U23ITTC02	Programming in Java	0	F	FAIL
+4	U23MATC05	Discrete Mathematics and Graph Theory	5	E	PASS
 
 
 ==========================================================================================
@@ -291,33 +331,98 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC020 | Name: N/A | DOB: 03/01/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC020 | Name: HITESHREE M | DOB: 01/03/2007 | SGPA: 9.43 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	9	A	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	10	S	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	10	S	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	10	S	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	10	S	PASS
+4	U23CSPC03	Database Management Systems Laboratory	10	S	PASS
+4	U23CSTC04	Database Management Systems	9	A	PASS
+4	U23ENPC02	General Proficiency - II	10	S	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	9	A	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	9	A	PASS
 
 
 ==========================================================================================
-Register Number: 24UCC021 | Name: N/A | DOB: 02/07/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC021 | Name: IESWARYA E | DOB: 07/02/2007 | SGPA: 4.74 | Status: FAIL
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	6	D	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	8	B	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	7	C	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	5	E	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	8	B	PASS
+4	U23ITTC02	Programming in Java	0	F	FAIL
+4	U23MATC05	Discrete Mathematics and Graph Theory	0	F	FAIL
 
 
 ==========================================================================================
-Register Number: 24UCC022 | Name: N/A | DOB: 05/08/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC022 | Name: JEEVAN S | DOB: 08/05/2007 | SGPA: 7.91 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	8	B	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	8	B	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	8	B	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	8	B	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	9	A	PASS
+4	U23ITTC02	Programming in Java	6	D	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	8	B	PASS
 
 
 ==========================================================================================
-Register Number: 24UCC023 | Name: N/A | DOB: 11/08/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC023 | Name: KARTHIKEYAN T | DOB: 08/11/2006 | SGPA: 7.52 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	8	B	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	10	S	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	7	C	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	8	B	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	7	C	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	9	A	PASS
+4	U23ITTC02	Programming in Java	5	E	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	8	B	PASS
 
 
 ==========================================================================================
-Register Number: 24UCC024 | Name: N/A | DOB: 05/10/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC024 | Name: KEERTHIPRIYA S | DOB: 10/05/2007 | SGPA: 8.04 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	8	B	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	10	S	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	8	B	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	10	S	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	8	B	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	8	B	PASS
+4	U23ENPC02	General Proficiency - II	10	S	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	6	D	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	8	B	PASS
 
 
 ==========================================================================================
@@ -397,9 +502,22 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC029 | Name: N/A | DOB: 02/03/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC029 | Name: MITHULA T | DOB: 03/02/2007 | SGPA: 7.35 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	8	B	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	7	C	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	7	C	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	8	B	PASS
+4	U23ENPC02	General Proficiency - II	10	S	PASS
+4	U23ITPC02	Programming in Java Laboratory	9	A	PASS
+4	U23ITTC02	Programming in Java	6	D	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	6	D	PASS
 
 
 ==========================================================================================
@@ -481,9 +599,22 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC034 | Name: N/A | DOB: 05/11/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC034 | Name: NITESHWAR P | DOB: 11/05/2007 | SGPA: 6.78 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	6	D	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	6	D	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	5	E	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	5	E	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	8	B	PASS
 
 
 ==========================================================================================
@@ -525,33 +656,99 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC037 | Name: N/A | DOB: 05/07/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC037 | Name: PAVAN M | DOB: 07/05/2007 | SGPA: 8.61 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	9	A	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	9	A	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	9	A	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	8	B	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	9	A	PASS
+4	U23ITTC02	Programming in Java	7	C	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	9	A	PASS
 
 
 ==========================================================================================
-Register Number: 24UCC038 | Name: N/A | DOB: 06/05/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC038 | Name: POOJA S | DOB: 05/06/2006 | SGPA: 6.22 | Status: FAIL
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	8	B	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	8	B	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	0	F	FAIL
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	8	B	PASS
+4	U23ITTC02	Programming in Java	5	E	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	6	D	PASS
 
 
 ==========================================================================================
-Register Number: 24UCC039 | Name: N/A | DOB: 06/05/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC039 | Name: POOMIJA S | DOB: 05/06/2006 | SGPA: 4 | Status: FAIL
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	5	E	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	7	C	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	0	F	FAIL
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	8	B	PASS
+4	U23ITTC02	Programming in Java	0	F	FAIL
+4	U23MATC05	Discrete Mathematics and Graph Theory	0	F	FAIL
 
 
 ==========================================================================================
-Register Number: 24UCC040 | Name: N/A | DOB: 06/12/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC040 | Name: PRASANA VENGATES M | DOB: 12/06/2006 | SGPA: 8.09 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	8	B	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	8	B	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	9	A	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	8	B	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	6	D	PASS
+4	U23KHB401	Cryptography and Cyber Security	9	A	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	8	B	PASS
 
 
 ==========================================================================================
-Register Number: 24UCC041 | Name: N/A | DOB: 04/01/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC041 | Name: PRETTHY S | DOB: 01/04/2007 | SGPA: 8.43 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	8	B	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	10	S	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	8	B	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	10	S	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	9	A	PASS
+4	U23CSPC03	Database Management Systems Laboratory	10	S	PASS
+4	U23CSTC04	Database Management Systems	9	A	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	7	C	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	8	B	PASS
 
 
 ==========================================================================================
@@ -612,9 +809,22 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC045 | Name: N/A | DOB: 03/09/2007 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC045 | Name: REEGAN C | DOB: 09/03/2007 | SGPA: 7.09 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	5	E	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	7	C	PASS
+4	U23CSPC03	Database Management Systems Laboratory	10	S	PASS
+4	U23CSTC04	Database Management Systems	8	B	PASS
+4	U23ENPC02	General Proficiency - II	10	S	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	5	E	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	7	C	PASS
 
 
 ==========================================================================================
@@ -675,9 +885,22 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC049 | Name: N/A | DOB: 12/05/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC049 | Name: SAKTHIVEL N | DOB: 05/12/2006 | SGPA: 6.3 | Status: FAIL
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	9	A	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	8	B	PASS
+4	U23CCM404	Right to Information and Good Governance	10	S	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	9	A	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	10	S	PASS
+4	U23CCT406	Computer and Communication Networks	7	C	PASS
+4	U23CSPC03	Database Management Systems Laboratory	9	A	PASS
+4	U23CSTC04	Database Management Systems	7	C	PASS
+4	U23ENPC02	General Proficiency - II	10	S	PASS
+4	U23ITPC02	Programming in Java Laboratory	10	S	PASS
+4	U23ITTC02	Programming in Java	0	F	FAIL
+4	U23MATC05	Discrete Mathematics and Graph Theory	5	E	PASS
 
 
 ==========================================================================================
@@ -720,9 +943,22 @@ Sem	Subject Code	Subject Name	Point	Grade Point	Result
 
 
 ==========================================================================================
-Register Number: 24UCC052 | Name: N/A | DOB: 10/08/2006 | SGPA: N/A | Status: NO_DATA
+Register Number: 24UCC052 | Name: SUJIT K | DOB: 08/10/2006 | SGPA: 7.09 | Status: PASS
 ==========================================================================================
-No Result Found on Portal for this Register Number / DOB combination.
+Sem	Subject Code	Subject Name	Point	Grade Point	Result
+4	U23CCB401	Operating Systems Principles and Practices	7	C	PASS
+4	U23CCC492	Certification course-IV : Cyber Security	10	S	PASS
+4	U23CCE401	Professional Elective - I : Mobile Communication and Networks	7	C	PASS
+4	U23CCM404	Right to Information and Good Governance	9	A	PASS
+4	U23CCP403	Computer and Communication Networks Laboratory	10	S	PASS
+4	U23CCS402	Skill Enhancement Course II : Computer Hardware and Troubleshooting	9	A	PASS
+4	U23CCT406	Computer and Communication Networks	9	A	PASS
+4	U23CSPC03	Database Management Systems Laboratory	8	B	PASS
+4	U23CSTC04	Database Management Systems	5	E	PASS
+4	U23ENPC02	General Proficiency - II	9	A	PASS
+4	U23ITPC02	Programming in Java Laboratory	9	A	PASS
+4	U23ITTC02	Programming in Java	5	E	PASS
+4	U23MATC05	Discrete Mathematics and Graph Theory	7	C	PASS
 
 
 ==========================================================================================
